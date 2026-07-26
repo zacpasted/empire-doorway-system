@@ -11,6 +11,7 @@ import AdminDashboard from "./pages/AdminDashboard";
 import Atrium from "./pages/library/Atrium";
 import Vault from "./pages/library/Vault";
 import Library from "./pages/Library";
+import ApplyLanding from "./pages/ApplyLanding";
 import Apply from "./pages/library/Apply";
 import Pending from "./pages/library/Pending";
 import SignIn from "./pages/library/SignIn";
@@ -37,6 +38,9 @@ const App = () => (
           {/* The PASTED Library — public */}
           <Route path="/" element={<Navigate to="/library" replace />} />
           <Route path="/library" element={<Library />} />
+
+          {/* PASTED studio — partnership application landing */}
+          <Route path="/apply" element={<ApplyLanding />} />
           <Route path="/library/atrium" element={<Atrium />} />
           <Route path="/library/gate" element={<Vault />} />
           <Route path="/library/apply" element={<Apply />} />
